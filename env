@@ -1,3 +1,0 @@
-export UV_PYTHON_INSTALL_DIR="/home/ubuntu/anders-orivo/uv_dirs/python"
-export UV_CACHE_DIR="/home/ubuntu/anders-orivo/uv_dirs/.cache"
-export UV_TOOL_DIR="/home/ubuntu/anders-orivo/uv_dirs/tools"
